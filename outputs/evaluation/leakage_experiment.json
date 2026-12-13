@@ -1,0 +1,17 @@
+{
+  "description": "MobileNetV2 head only (frozen ImageNet base), 10 epochs, same settings for both splits; test set not used.",
+  "random_split": {
+    "train_images": 745,
+    "heldout_images": 150,
+    "heldout_with_near_copy_in_training": 0.96,
+    "heldout_accuracy": 0.7267,
+    "heldout_macro_f1": 0.6767
+  },
+  "grouped_split": {
+    "train_images": 745,
+    "heldout_images": 150,
+    "heldout_with_near_copy_in_training": 0.0,
+    "heldout_accuracy": 0.4533,
+    "heldout_macro_f1": 0.4316
+  }
+}

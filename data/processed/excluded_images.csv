@@ -1,0 +1,54 @@
+path,filename,label,reason
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (8).jpg,Bengin case (8).jpg,Benign,exact duplicate of Bengin case (7).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (10).jpg,Bengin case (10).jpg,Benign,exact duplicate of Bengin case (9).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (16).jpg,Bengin case (16).jpg,Benign,exact duplicate of Bengin case (15).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (18).jpg,Bengin case (18).jpg,Benign,exact duplicate of Bengin case (17).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (23).jpg,Bengin case (23).jpg,Benign,exact duplicate of Bengin case (22).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (27).jpg,Bengin case (27).jpg,Benign,exact duplicate of Bengin case (26).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (63).jpg,Bengin case (63).jpg,Benign,exact duplicate of Bengin case (62).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (65).jpg,Bengin case (65).jpg,Benign,exact duplicate of Bengin case (64).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (72).jpg,Bengin case (72).jpg,Benign,exact duplicate of Bengin case (71).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (75).jpg,Bengin case (75).jpg,Benign,exact duplicate of Bengin case (74).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (85).jpg,Bengin case (85).jpg,Benign,exact duplicate of Bengin case (84).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (91).jpg,Bengin case (91).jpg,Benign,exact duplicate of Bengin case (90).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (95).jpg,Bengin case (95).jpg,Benign,exact duplicate of Bengin case (94).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (97).jpg,Bengin case (97).jpg,Benign,exact duplicate of Bengin case (96).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (105).jpg,Bengin case (105).jpg,Benign,exact duplicate of Bengin case (104).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (107).jpg,Bengin case (107).jpg,Benign,exact duplicate of Bengin case (106).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (113).jpg,Bengin case (113).jpg,Benign,exact duplicate of Bengin case (112).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (115).jpg,Bengin case (115).jpg,Benign,exact duplicate of Bengin case (114).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (60).jpg,Malignant case (60).jpg,Malignant,exact duplicate of Malignant case (3).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (62).jpg,Malignant case (62).jpg,Malignant,exact duplicate of Malignant case (4).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (65).jpg,Malignant case (65).jpg,Malignant,exact duplicate of Malignant case (5).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (68).jpg,Malignant case (68).jpg,Malignant,exact duplicate of Malignant case (6).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (71).jpg,Malignant case (71).jpg,Malignant,exact duplicate of Malignant case (7).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (73).jpg,Malignant case (73).jpg,Malignant,exact duplicate of Malignant case (2).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (138).jpg,Malignant case (138).jpg,Malignant,exact duplicate of Malignant case (10).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (139).jpg,Malignant case (139).jpg,Malignant,exact duplicate of Malignant case (11).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (140).jpg,Malignant case (140).jpg,Malignant,exact duplicate of Malignant case (12).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (141).jpg,Malignant case (141).jpg,Malignant,exact duplicate of Malignant case (13).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (148).jpg,Malignant case (148).jpg,Malignant,exact duplicate of Malignant case (14).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (152).jpg,Malignant case (152).jpg,Malignant,exact duplicate of Malignant case (15).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (155).jpg,Malignant case (155).jpg,Malignant,exact duplicate of Malignant case (8).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Malignant cases/Malignant case (156).jpg,Malignant case (156).jpg,Malignant,exact duplicate of Malignant case (9).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (406).jpg,Normal case (406).jpg,Normal,exact duplicate of Normal case (363).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (407).jpg,Normal case (407).jpg,Normal,exact duplicate of Normal case (365).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (408).jpg,Normal case (408).jpg,Normal,exact duplicate of Normal case (368).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (409).jpg,Normal case (409).jpg,Normal,exact duplicate of Normal case (375).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (410).jpg,Normal case (410).jpg,Normal,exact duplicate of Normal case (341).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (411).jpg,Normal case (411).jpg,Normal,exact duplicate of Normal case (331).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (412).jpg,Normal case (412).jpg,Normal,exact duplicate of Normal case (11).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (413).jpg,Normal case (413).jpg,Normal,exact duplicate of Normal case (19).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (414).jpg,Normal case (414).jpg,Normal,exact duplicate of Normal case (134).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (415).jpg,Normal case (415).jpg,Normal,exact duplicate of Normal case (145).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (416).jpg,Normal case (416).jpg,Normal,exact duplicate of Normal case (149).jpg
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (32).jpg,Bengin case (32).jpg,Benign,"near-identical to differently labelled image(s): Normal case (81).jpg, Normal case (82).jpg, Normal case (83).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (33).jpg,Bengin case (33).jpg,Benign,"near-identical to differently labelled image(s): Normal case (81).jpg, Normal case (82).jpg, Normal case (83).jpg, Normal case (84).jpg, Normal case (85).jpg, Normal case (86).jpg, Normal case (87).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Bengin cases/Bengin case (34).jpg,Bengin case (34).jpg,Benign,"near-identical to differently labelled image(s): Normal case (82).jpg, Normal case (83).jpg, Normal case (84).jpg, Normal case (85).jpg, Normal case (86).jpg, Normal case (87).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (81).jpg,Normal case (81).jpg,Normal,"near-identical to differently labelled image(s): Bengin case (32).jpg, Bengin case (33).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (82).jpg,Normal case (82).jpg,Normal,"near-identical to differently labelled image(s): Bengin case (32).jpg, Bengin case (33).jpg, Bengin case (34).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (83).jpg,Normal case (83).jpg,Normal,"near-identical to differently labelled image(s): Bengin case (32).jpg, Bengin case (33).jpg, Bengin case (34).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (84).jpg,Normal case (84).jpg,Normal,"near-identical to differently labelled image(s): Bengin case (33).jpg, Bengin case (34).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (85).jpg,Normal case (85).jpg,Normal,"near-identical to differently labelled image(s): Bengin case (33).jpg, Bengin case (34).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (86).jpg,Normal case (86).jpg,Normal,"near-identical to differently labelled image(s): Bengin case (33).jpg, Bengin case (34).jpg"
+data/raw/The IQ-OTHNCCD lung cancer dataset/Normal cases/Normal case (87).jpg,Normal case (87).jpg,Normal,"near-identical to differently labelled image(s): Bengin case (33).jpg, Bengin case (34).jpg"

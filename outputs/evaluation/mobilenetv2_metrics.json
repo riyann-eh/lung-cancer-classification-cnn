@@ -1,0 +1,56 @@
+{
+  "test_images": 149,
+  "accuracy": 0.6308724832214765,
+  "macro_precision": 0.5492285492285491,
+  "macro_recall": 0.5324529271897693,
+  "macro_f1": 0.5109217555961317,
+  "weighted_precision": 0.717790039937691,
+  "weighted_recall": 0.6308724832214765,
+  "weighted_f1": 0.6555719403448431,
+  "per_class": {
+    "Benign": {
+      "precision": 0.1282051282051282,
+      "recall": 0.35714285714285715,
+      "f1": 0.18867924528301888,
+      "support": 14
+    },
+    "Malignant": {
+      "precision": 0.8831168831168831,
+      "recall": 0.8717948717948718,
+      "f1": 0.8774193548387097,
+      "support": 78
+    },
+    "Normal": {
+      "precision": 0.6363636363636364,
+      "recall": 0.3684210526315789,
+      "f1": 0.4666666666666667,
+      "support": 57
+    }
+  },
+  "malignant_false_negatives": 10,
+  "malignant_test_images": 78,
+  "malignant_predicted_as": {
+    "Benign": 7,
+    "Malignant": 68,
+    "Normal": 3
+  },
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      9
+    ],
+    [
+      7,
+      68,
+      3
+    ],
+    [
+      27,
+      9,
+      21
+    ]
+  ],
+  "inference_ms_per_image": 86.2,
+  "model": "MobileNetV2 (transfer learning)"
+}

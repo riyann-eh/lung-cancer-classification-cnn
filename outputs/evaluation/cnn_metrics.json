@@ -1,0 +1,56 @@
+{
+  "test_images": 149,
+  "accuracy": 0.6577181208053692,
+  "macro_precision": 0.6524799885648943,
+  "macro_recall": 0.6299081035923142,
+  "macro_f1": 0.5255754475703325,
+  "weighted_precision": 0.7623450216998399,
+  "weighted_recall": 0.6577181208053692,
+  "weighted_f1": 0.5971952831322198,
+  "per_class": {
+    "Benign": {
+      "precision": 0.3125,
+      "recall": 0.7142857142857143,
+      "f1": 0.43478260869565216,
+      "support": 14
+    },
+    "Malignant": {
+      "precision": 0.7358490566037735,
+      "recall": 1.0,
+      "f1": 0.8478260869565217,
+      "support": 78
+    },
+    "Normal": {
+      "precision": 0.9090909090909091,
+      "recall": 0.17543859649122806,
+      "f1": 0.29411764705882354,
+      "support": 57
+    }
+  },
+  "malignant_false_negatives": 0,
+  "malignant_test_images": 78,
+  "malignant_predicted_as": {
+    "Benign": 0,
+    "Malignant": 78,
+    "Normal": 0
+  },
+  "confusion_matrix": [
+    [
+      10,
+      3,
+      1
+    ],
+    [
+      0,
+      78,
+      0
+    ],
+    [
+      22,
+      25,
+      10
+    ]
+  ],
+  "inference_ms_per_image": 77.7,
+  "model": "Custom CNN"
+}

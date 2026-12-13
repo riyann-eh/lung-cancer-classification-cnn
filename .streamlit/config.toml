@@ -1,0 +1,15 @@
+# Streamlit settings for this project (read automatically by `streamlit run app.py`).
+
+[theme]
+base = "dark"
+primaryColor = "#4C9AFF"              # subtle blue accent (buttons, sliders, links)
+backgroundColor = "#0B1A33"           # dark navy page background
+secondaryBackgroundColor = "#13294B"  # slightly lighter navy (sidebar, inputs)
+textColor = "#F4F7FB"                 # near-white text
+font = "sans serif"
+
+[server]
+maxUploadSize = 10                    # MB, matches MAX_UPLOAD_MB in config/config.py
+
+[browser]
+gatherUsageStats = false

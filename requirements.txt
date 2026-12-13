@@ -1,0 +1,28 @@
+# Exact versions used and tested for this project (Python 3.11, Windows, CPU).
+# Install inside a virtual environment:  python -m pip install -r requirements.txt
+
+# Deep learning
+tensorflow==2.21.0
+keras==3.15.1
+
+# Data handling and machine learning utilities
+numpy==2.4.6
+pandas==3.1.0
+scipy==1.17.1
+scikit-learn==1.9.1
+
+# Image processing
+opencv-python-headless==5.0.0.93
+pillow==13.0.0
+
+# Visualisation
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Web application
+streamlit==1.66.1
+
+# Testing and notebook execution
+pytest==9.2.0
+ipykernel==7.4.0
+nbconvert==7.17.2

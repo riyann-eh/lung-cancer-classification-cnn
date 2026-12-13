@@ -1,0 +1,12 @@
+,Custom CNN,MobileNetV2
+Test accuracy,0.678,0.617
+Macro precision,0.719,0.548
+Macro recall,0.719,0.537
+Macro F1,0.546,0.529
+Benign recall,1.0,0.286
+Malignant recall,1.0,0.59
+Normal recall,0.158,0.737
+Malignant missed,0 of 78,32 of 78
+Parameters,423139,2261827
+Epochs,37,24
+Training minutes (CPU),18.0,4.2

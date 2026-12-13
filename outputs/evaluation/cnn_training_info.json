@@ -1,0 +1,32 @@
+{
+  "model": "Custom CNN",
+  "trained_on": "2026-11-01T04:06:11",
+  "hardware": "CPU only (AMD64, 8 logical cores)",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1",
+  "training_seconds": 1532.5,
+  "epochs_run": 44,
+  "best_epoch": 34,
+  "best_val_loss": 0.4705,
+  "val_accuracy_at_best_epoch": 0.82,
+  "train_accuracy_at_best_epoch": 0.7826,
+  "batch_size": 32,
+  "image_size": 224,
+  "train_images": 745,
+  "val_images": 150,
+  "class_weights": {
+    "Benign": 3.498,
+    "Malignant": 0.637,
+    "Normal": 0.874
+  },
+  "learning_rate": 0.001,
+  "max_epochs": 45,
+  "min_epochs_before_early_stopping": 25,
+  "reduce_lr_patience": 6,
+  "batchnorm_momentum": 0.9,
+  "parameters": {
+    "total": 423139,
+    "trainable": 422179,
+    "non_trainable": 960
+  }
+}

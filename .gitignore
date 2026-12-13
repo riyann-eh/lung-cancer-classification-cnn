@@ -1,0 +1,13 @@
+# Python environment and caches (recreated with requirements.txt)
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# The raw dataset (about 157 MB). Download it again with docs/DATASET_GUIDE.md.
+data/raw/
+
+# Documentation folder (excluded per project owner's request)
+docs/

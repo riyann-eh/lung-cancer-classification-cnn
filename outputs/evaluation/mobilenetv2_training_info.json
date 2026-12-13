@@ -1,0 +1,39 @@
+{
+  "model": "MobileNetV2 (transfer learning)",
+  "trained_on": "2026-11-01T04:11:07",
+  "hardware": "CPU only (AMD64, 8 logical cores)",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1",
+  "training_seconds": 295.0,
+  "epochs_run": 23,
+  "best_epoch": 2,
+  "best_val_loss": 0.8198,
+  "val_accuracy_at_best_epoch": 0.6867,
+  "train_accuracy_at_best_epoch": 0.7168,
+  "batch_size": 32,
+  "image_size": 224,
+  "train_images": 745,
+  "val_images": 150,
+  "class_weights": {
+    "Benign": 3.498,
+    "Malignant": 0.637,
+    "Normal": 0.874
+  },
+  "head_learning_rate": 0.001,
+  "fine_tune_learning_rate": 1e-05,
+  "max_head_epochs": 15,
+  "max_fine_tune_epochs": 20,
+  "stage1_epochs_run": 12,
+  "fine_tune_start_epoch": 13,
+  "fine_tuned_layers": 19,
+  "parameters_stage1": {
+    "total": 2261827,
+    "trainable": 3843,
+    "non_trainable": 2257984
+  },
+  "parameters_stage2": {
+    "total": 2261827,
+    "trainable": 1514563,
+    "non_trainable": 747264
+  }
+}
